@@ -189,7 +189,7 @@ _start:                                                                  \
 
 #define RVTEST_END           \
         li a0, 1;            \
-        li a1, 0xfffffffc;   \
+        li a1, 0xfffffffb;   \
         sb a0, 0(a1);        \
         nop;        \
         nop;        \
